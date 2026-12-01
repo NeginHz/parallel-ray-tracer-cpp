@@ -29,4 +29,4 @@ These are the fastest configurations for each strategy in one full-resolution ru
 
 All 15 parallel configurations matched the baseline pixel for pixel. Dynamic scheduling with four threads and 16 × 16 tiles was fastest in this run.
 
-See the [full benchmark report](REPORT.md) for the methodology, all configurations, and per-thread timings.
+See the [full benchmark report](REPORT.pdf) for the methodology, all configurations, and per-thread timings.
